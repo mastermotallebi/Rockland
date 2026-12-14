@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="potBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e9ecef"/>
+    </radialGradient>
+    <linearGradient id="crimsonEnamel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="55%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <linearGradient id="lidGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="45%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="steelKnob" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#potBg)"/>
+  <ellipse cx="200" cy="316" rx="115" ry="18" fill="#0f172a" opacity="0.12"/>
+  <!-- Left & Right Cast Iron Handles -->
+  <path d="M90 198 C62 198 58 228 88 228" stroke="#991b1b" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M310 198 C338 198 342 228 312 228" stroke="#991b1b" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <!-- Pot Body -->
+  <path d="M88 182 H312 L300 282 C297 301 278 310 200 310 C122 310 103 301 100 282 Z" fill="url(#crimsonEnamel)"/>
+  <!-- Gloss Highlight -->
+  <path d="M114 196 L122 288 C132 294 146 297 160 298 L154 196 Z" fill="#ffffff" opacity="0.14"/>
+  <!-- Rim -->
+  <ellipse cx="200" cy="182" rx="114" ry="20" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="3"/>
+  <ellipse cx="200" cy="182" rx="104" ry="15" fill="#f8fafc"/>
+  <!-- Lid -->
+  <path d="M88 178 C96 134 144 122 200 122 C256 122 304 134 312 178 C275 190 125 190 88 178 Z" fill="url(#lidGrad)"/>
+  <ellipse cx="200" cy="144" rx="54" ry="9" fill="#ffffff" opacity="0.14"/>
+  <!-- Lid Rings & Knob -->
+  <ellipse cx="200" cy="134" rx="44" ry="7" stroke="#7f1d1d" stroke-width="2" opacity="0.45"/>
+  <rect x="188" y="108" width="24" height="14" rx="4" fill="url(#steelKnob)"/>
+  <ellipse cx="200" cy="108" rx="18" ry="6" fill="url(#steelKnob)"/>
+</svg>

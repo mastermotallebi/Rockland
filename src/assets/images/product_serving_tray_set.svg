@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="trayBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </radialGradient>
+    <linearGradient id="mirrorSteel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#cbd5e1"/>
+      <stop offset="70%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#trayBg)"/>
+  <ellipse cx="200" cy="300" rx="140" ry="18" fill="#0f172a" opacity="0.1"/>
+  <!-- Tray Handles -->
+  <path d="M62 238 C42 238 42 260 64 260" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M338 238 C358 238 358 260 336 260" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+  <!-- Main Rectangular/Oval Serving Tray -->
+  <ellipse cx="200" cy="252" rx="142" ry="38" fill="url(#mirrorSteel)" stroke="#94a3b8" stroke-width="3"/>
+  <ellipse cx="200" cy="248" rx="124" ry="28" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Porcelain Serving Bowls -->
+  <path d="M112 204 H178 L170 238 C166 248 124 248 120 238 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <ellipse cx="145" cy="204" rx="33" ry="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M222 204 H288 L280 238 C276 248 234 248 230 238 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2.5"/>
+  <ellipse cx="255" cy="204" rx="33" ry="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <!-- Center Tall Bowl with Lid -->
+  <path d="M158 178 H242 L232 228 C227 240 173 240 168 228 Z" fill="#ffffff" stroke="#94a3b8" stroke-width="2.5"/>
+  <path d="M160 176 C168 150 232 150 240 176 Z" fill="#e2e8f0" opacity="0.6" stroke="#94a3b8" stroke-width="2"/>
+  <circle cx="200" cy="150" r="8" fill="#e51213"/>
+</svg>

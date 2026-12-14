@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="twinBg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e4e7ec"/>
+    </radialGradient>
+    <linearGradient id="steelBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="30%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#twinBg)"/>
+  <ellipse cx="200" cy="306" rx="145" ry="15" fill="#0f172a" opacity="0.1"/>
+  <!-- Frame & Stand -->
+  <path d="M62 192 H338 L328 292 H314 L320 206 H80 L86 292 H72 Z" fill="url(#steelBody)"/>
+  <rect x="92" y="276" width="216" height="8" rx="4" fill="#94a3b8"/>
+  <!-- Two Candle Holders -->
+  <rect x="128" y="258" width="32" height="18" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="240" y="258" width="32" height="18" rx="3" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <path d="M144 244 C149 250 148 256 144 256 C140 256 139 250 144 244 Z" fill="#f59e0b"/>
+  <path d="M256 244 C261 250 260 256 256 256 C252 256 251 250 256 244 Z" fill="#f59e0b"/>
+  <!-- Side Handles -->
+  <path d="M64 176 C44 176 44 202 64 202" stroke="url(#goldAccent)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M336 176 C356 176 356 202 336 202" stroke="url(#goldAccent)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Twin Dishes -->
+  <rect x="74" y="168" width="120" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="206" y="168" width="120" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <!-- Glass Lids -->
+  <path d="M76 164 C84 136 184 136 192 164 Z" fill="#cbd5e1" opacity="0.55" stroke="#94a3b8" stroke-width="2.5"/>
+  <path d="M208 164 C216 136 316 136 324 164 Z" fill="#cbd5e1" opacity="0.55" stroke="#94a3b8" stroke-width="2.5"/>
+  <!-- Gold Lid Handles -->
+  <path d="M120 138 C120 128 148 128 148 138" stroke="url(#goldAccent)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M252 138 C252 128 280 128 280 138" stroke="url(#goldAccent)" stroke-width="6" stroke-linecap="round"/>
+</svg>
